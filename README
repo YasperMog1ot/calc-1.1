@@ -1,0 +1,15 @@
+calculator 1.0 
+
+how to use
+
+run the python file and choose a number from the menu.
+
+1 - start a new calculation
+
+2 - use the last answer
+
+3 - show calculation history
+
+4 - clear history
+
+5 - close the calculator
